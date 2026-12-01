@@ -20,6 +20,8 @@ Put this repository's files in a folder named `Beacon` inside your Forever clien
 
 If you download the repository as a ZIP from GitHub, the folder inside is named `Beacon-main`. Rename it to `Beacon`, or the game won't load the addon.
 
+Beacon doesn't run alongside **KinFolk**, which has its own Discord pings built on Beacon. If KinFolk is enabled, Beacon turns itself off and says so in chat. Your Beacon lists are kept for when KinFolk is disabled or removed.
+
 Your guild's Discord connection must already be set up: each player turns on Discord in the game's Social options, and a guild leader or officer links the guild's Discord channel in the guild settings.
 
 ## Using Beacon

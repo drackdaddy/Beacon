@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.2 - Steps aside for KinFolk
+
+- If KinFolk is enabled, Beacon now turns itself off, because KinFolk has its own Discord pings built on Beacon. This stops guild chat from being converted twice. Beacon prints one line in chat at login to say it's off.
+- Your Beacon lists and settings are kept. If you disable or remove KinFolk, Beacon works again with everything as you left it.
+- Made with the assistance of AI.
+
 ## 1.1.1 - MIT License
 
 - Beacon is now open source under the MIT License. Anyone can use, copy, change and share the code, as long as the license notice stays with it.

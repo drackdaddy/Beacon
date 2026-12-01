@@ -1,4 +1,8 @@
 local addonName, ns = ...
+-- Beacon stays off when KinFolk is enabled (see the KinFolk check in Core.lua).
+if ns.disabled then
+	return
+end
 
 ---------------------------------------------------------------------------
 -- Beacon window

@@ -1,5 +1,23 @@
 local addonName, ns = ...
 
+---------------------------------------------------------------------------
+-- KinFolk check
+-- KinFolk has its own Discord pings, built on Beacon. When KinFolk will load
+-- for this character, Beacon stays off so guild chat isn't converted twice:
+-- this file and every Beacon file after it return before creating anything.
+-- BeaconDB is left untouched, so the lists are still there if KinFolk is
+-- later disabled or removed. Checked when the file loads, because Beacon
+-- usually loads before KinFolk.
+-- Events: none
+-- SavedVariables: none
+---------------------------------------------------------------------------
+ns.disabled = C_AddOns.IsAddOnLoadable("KinFolk")
+if ns.disabled then
+	DEFAULT_CHAT_FRAME:AddMessage(NORMAL_FONT_COLOR:WrapTextInColorCode("Beacon: ")
+		.. "KinFolk is installed and has Discord pings built in, so Beacon is turned off. Disable KinFolk to use Beacon.")
+	return
+end
+
 -- Guild rank indexes that count as officers: 0 is the Guild Master, 1 is the rank
 -- directly below. Every client reads ranks from the same roster, so senders and
 -- receivers always agree on who may edit and push the guild list.
